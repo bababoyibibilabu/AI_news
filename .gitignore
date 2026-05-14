@@ -1,0 +1,32 @@
+# 环境变量
+.env
+
+# Cookies（敏感信息）
+cookies.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+
+# twscrape
+accounts.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 日志
+logs/
+*.log

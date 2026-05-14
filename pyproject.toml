@@ -1,0 +1,14 @@
+[project]
+name = "ai-daily-digest"
+version = "0.1.0"
+description = "每日 AI 资讯日报工具 - 从 X 采集热门 AI 内容，LLM 摘要后推送到飞书"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27.0",
+    "openai>=1.30.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+ai-digest = "src.main:cli"

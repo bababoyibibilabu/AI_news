@@ -1,0 +1,72 @@
+# AI 日报全局设置
+
+# 调度设置
+schedule:
+  push_time: "08:00"
+  timezone: "Asia/Shanghai"
+  time_window_hours: 24
+
+# 日报设置
+digest:
+  max_items: 30
+  highlight_count: 5
+  categories:
+    - 模型发布
+    - 工具更新
+    - 行业观点
+    - 技术解读
+    - 创业动态
+    - 其他
+
+# 热度公式权重
+heat_formula:
+  likes: 1
+  retweets: 3
+  replies: 2
+  views: 0.01
+
+# 提权规则
+boost:
+  official_multiplier: 2.0
+  release_keywords_multiplier: 1.5
+  high_priority_multiplier: 1.3
+  release_keywords:
+    - launch
+    - release
+    - announce
+    - announcing
+    - introducing
+    - 发布
+    - 开源
+    - 上线
+    - open source
+    - now available
+
+# LLM 设置
+llm:
+  model: "gpt-5.4-mini"
+  max_tokens: 4096
+  temperature: 0.3
+
+# 过滤设置
+filter:
+  remove_pure_retweets: true
+  remove_pure_replies: true
+  similarity_threshold: 0.85
+  blacklist_keywords:
+    - 抽奖
+    - giveaway
+    - airdrop
+    - 广告
+    - sponsored
+    - ad
+
+# Twitter (twikit) 设置
+twitter:
+  max_concurrency: 3        # 并发数（保守避免 rate limit）
+  request_delay: 3          # 请求间隔（秒）
+
+# 飞书设置
+feishu:
+  max_retries: 3
+  retry_interval: 30
