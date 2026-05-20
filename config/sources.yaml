@@ -1,239 +1,144 @@
 # AI 日报信源列表
 
 sources:
-  # 华语区 AI 博主
+  # 华语区 AI 博主（100 位）
   cn_bloggers:
-    - username: dotey
-      display_name: 宝玉
-      tags: [Prompt工程, LLM实战, 工具]
-      priority: 8
-      enabled: true
-    - username: vista8
-      display_name: 向阳乔木
-      tags: [LLM研究, Agent, 趋势]
-      priority: 7
-      enabled: true
-    - username: kaifulee
-      display_name: 李开复
-      tags: [产业趋势, 创业]
-      priority: 8
-      enabled: true
-    - username: lijigang
-      display_name: 李继刚
-      tags: [Prompt, 创意应用]
-      priority: 6
-      enabled: true
-    - username: op7418
-      display_name: 归藏
-      tags: [AI绘画, 视频生成, AIGC]
-      priority: 7
-      enabled: true
-    - username: lxfater
-      display_name: 铁锤人
-      tags: [工具落地, 实操]
-      priority: 6
-      enabled: true
-    - username: oran_ge
-      display_name: 橘子
-      tags: [AI创业]
-      priority: 5
-      enabled: true
-    - username: AI_jacksaku
-      display_name: 阿川
-      tags: [运营增长, 创业]
-      priority: 5
-      enabled: true
-    - username: jinchenma_ai
-      display_name: 金尘马
-      tags: [自媒体, 转型]
-      priority: 5
-      enabled: true
-    - username: dashen_wang
-      display_name: AI最严厉的父亲
-      tags: [企业落地, 技术]
-      priority: 6
-      enabled: true
-    - username: rwayne
-      display_name: Roland.W
-      tags: [流量, 专业]
-      priority: 5
-      enabled: true
-    - username: Pluvio9yte
-      display_name: Pluvio9yte
-      tags: [工具使用]
-      priority: 4
-      enabled: true
-    - username: bozhou_ai
-      display_name: bozhou_ai
-      tags: [实战工具]
-      priority: 4
-      enabled: true
-    - username: wadezone
-      display_name: wadezone
-      tags: [变现方法]
-      priority: 4
-      enabled: true
-    - username: Eejoylove
-      display_name: Eejoylove
-      tags: [财富, 应用]
-      priority: 4
-      enabled: true
+    - {username: dotey, display_name: 宝玉, tags: [AI, 软件工程, 工程管理], priority: 9, enabled: true}
+    - {username: oran_ge, display_name: Orange AI, tags: [AI Agent, AI OS, 产品实战], priority: 9, enabled: true}
+    - {username: vista8, display_name: 向阳乔木, tags: [AI工具, 产品实践, 科技趋势], priority: 8, enabled: true}
+    - {username: waylybaye, display_name: Baye, tags: [独立开发, App, OpenCat], priority: 8, enabled: true}
+    - {username: yetone, display_name: yetone, tags: [AI Coding, Agent, 编辑器], priority: 8, enabled: true}
+    - {username: HiTw93, display_name: Tw93, tags: [开源, Pake, 前端], priority: 8, enabled: true}
+    - {username: lxfater, display_name: 铁锤人, tags: [AI创业, 实验, 工具落地], priority: 8, enabled: true}
+    - {username: bearliu, display_name: Bear Liu, tags: [AI, 设计, 播客], priority: 7, enabled: true}
+    - {username: dashhuang, display_name: Dash, tags: [游戏, 产品, 创业, AI], priority: 7, enabled: true}
+    - {username: pandatalk8, display_name: Mr Panda, tags: [AI产品, 出海, 独立创业], priority: 7, enabled: true}
+    - {username: cellinlab, display_name: Cell 细胞, tags: [AI, Crypto, 创作者网络], priority: 7, enabled: true}
+    - {username: turingou, display_name: 郭宇, tags: [Web3, 工程审美, 观察], priority: 7, enabled: true}
+    - {username: xicilion, display_name: 响马, tags: [AI, 工程, 产品, 创业], priority: 7, enabled: true}
+    - {username: ruanyf, display_name: ruanyf, tags: [周刊, 软件开发, AI工具], priority: 8, enabled: true}
+    - {username: tualatrix, display_name: 图拉鼎, tags: [开发者, 产品, macOS], priority: 7, enabled: true}
+    - {username: yuxiyou, display_name: 尤雨溪, tags: [Vue, Vite, 开源], priority: 8, enabled: true}
+    - {username: xiaohu, display_name: 小互, tags: [前沿科技, AI更新], priority: 7, enabled: true}
+    - {username: cydiar404, display_name: Cydiar, tags: [产品, 设计, 创业], priority: 7, enabled: true}
+    - {username: jimmy_jinglv, display_name: 吕立青, tags: [软件, 学习, 赚钱], priority: 6, enabled: true}
+    - {username: yucheng, display_name: YC, tags: [AI, 出海增长, 组织], priority: 7, enabled: true}
+    - {username: gefei55, display_name: 哥飞, tags: [SEO, AdSense, AI出海], priority: 7, enabled: true}
+    - {username: barret_china, display_name: Barret李靖, tags: [AI工程, 云原生], priority: 7, enabled: true}
+    - {username: jackywine, display_name: Jackywine, tags: [Prompt, AI工具, 一人公司], priority: 7, enabled: true}
+    - {username: yihui_indie, display_name: Yihui, tags: [AI Coding, AI动漫, 创作], priority: 7, enabled: true}
+    - {username: real_kai42, display_name: Kai, tags: [独立开发, Web Worker], priority: 7, enabled: true}
+    - {username: chunxiangai, display_name: 赵纯想, tags: [AI短剧, 教育, 出海], priority: 6, enabled: true}
+    - {username: yihong0618, display_name: yihong0618, tags: [开源, 独立开发, 跑步], priority: 7, enabled: true}
+    - {username: goocarlos, display_name: Luyu Zhang, tags: [Dify, AI应用, 工作流], priority: 8, enabled: true}
+    - {username: idoubicc, display_name: idoubi, tags: [builder, 产品], priority: 6, enabled: true}
+    - {username: mranti, display_name: Michael Anti, tags: [媒体, 科技评论, 全球事务], priority: 7, enabled: true}
+    - {username: huangyun_122, display_name: 黄赟, tags: [Prompt, AI工具, 实践], priority: 7, enabled: true}
+    - {username: vikingmute, display_name: Viking, tags: [独立开发, SaaS, 出海], priority: 6, enabled: true}
+    - {username: luoleiorg, display_name: luolei, tags: [全栈, YouTube, 学习], priority: 6, enabled: true}
+    - {username: geekbb, display_name: Geek, tags: [工具, 软件, 数字生活], priority: 7, enabled: true}
+    - {username: hylarucoder, display_name: 海拉鲁编程客, tags: [Agent, 编程, 视频], priority: 7, enabled: true}
+    - {username: imwsl90, display_name: 卫斯理, tags: [产品, AI, 出海, 中年], priority: 6, enabled: true}
+    - {username: tuturetom, display_name: Tom Huang, tags: [AI设计, Open Design, Nexu], priority: 7, enabled: true}
+    - {username: cuimao, display_name: CuiMao, tags: [AI开发, 深度学习, 工具], priority: 7, enabled: true}
+    - {username: indigox, display_name: indigo, tags: [投资, 产品, AI, Web3], priority: 7, enabled: true}
+    - {username: financeyf5, display_name: AI Will, tags: [增长, AI商业分析], priority: 7, enabled: true}
+    - {username: randyloop, display_name: Randy Lu, tags: [全栈, 工具, 小产品], priority: 6, enabled: true}
+    - {username: zhang_benita, display_name: 张小珺, tags: [科技记者, 播客, AI], priority: 7, enabled: true}
+    - {username: shengxj1, display_name: 花果山大圣, tags: [前端, Web3, AI, 课程], priority: 6, enabled: true}
+    - {username: app_sail, display_name: Asa, tags: [独立开发, 支付, 社区], priority: 6, enabled: true}
+    - {username: iamtonyzhu, display_name: Tony出海, tags: [AI出海, SEO, 社媒], priority: 6, enabled: true}
+    - {username: lijigang, display_name: 李继刚, tags: [AI, 提示词, 个人表达], priority: 7, enabled: true}
+    - {username: xbanboo, display_name: banboo, tags: [AI自动化, 甩手掌柜], priority: 6, enabled: true}
+    - {username: kevinzhow, display_name: kevinzhow, tags: [独立maker, 日语, 产品], priority: 6, enabled: true}
+    - {username: diygod, display_name: DIYgod, tags: [RSSHub, Folo, 开源], priority: 7, enabled: true}
+    - {username: saitowu, display_name: Saito, tags: [创业, 硬地骇客], priority: 6, enabled: true}
+    - {username: karminski3, display_name: karminski-牙医, tags: [Coder, 硬件, maker], priority: 6, enabled: true}
+    - {username: himself65, display_name: Bread, tags: [AI Engineer, 工程实践], priority: 7, enabled: true}
+    - {username: foxshuo, display_name: 阑夕, tags: [媒体, 科技评论], priority: 7, enabled: true}
+    - {username: xianyuli, display_name: Xiangyu 香鱼, tags: [神经科学, AI, 模型], priority: 7, enabled: true}
+    - {username: hwwaanng, display_name: Hwang, tags: [macOS, iOS, 设计工具], priority: 6, enabled: true}
+    - {username: manateelazycat, display_name: Andy Stewart, tags: [懒猫微服, 服务器, 软硬件], priority: 7, enabled: true}
+    - {username: hq4ai, display_name: 汗青 HQ, tags: [AIGC, AI艺术, 虚拟偶像], priority: 7, enabled: true}
+    - {username: dongxi_nlp, display_name: 马东锡 NLP, tags: [NLP, 自动驾驶, Agent], priority: 7, enabled: true}
+    - {username: jamesai, display_name: 在悉尼和稀泥, tags: [副业, 出海, 咨询], priority: 6, enabled: true}
+    - {username: gorden_sun, display_name: Gorden Sun, tags: [AI资讯, 日更], priority: 7, enabled: true}
+    - {username: abskoop, display_name: ahhhhfs, tags: [AI工具, 开源项目, 效率], priority: 7, enabled: true}
+    - {username: gosailglobal, display_name: Jason Zhu, tags: [独立开发, AI产品, 出海], priority: 6, enabled: true}
+    - {username: feltanimalworld, display_name: Susan STEM, tags: [熵控, 语言系统, AI], priority: 6, enabled: true}
+    - {username: jiaxi_cui, display_name: Panda, tags: [创意产品, 视频, builder], priority: 6, enabled: true}
+    - {username: khazix0918, display_name: 数字生命卡兹克, tags: [大模型, 数字生命, 前沿], priority: 6, enabled: true}
+    - {username: lewangx, display_name: LE, tags: [AI toys, FoloToy], priority: 6, enabled: true}
+    - {username: wong2__, display_name: wong2, tags: [ChatHub, 浏览器AI工具], priority: 6, enabled: true}
+    - {username: interjc, display_name: Justin, tags: [AIGC, 产品, builder], priority: 6, enabled: true}
+    - {username: coooolxyh, display_name: Yuhang, tags: [NVIDIA, infra, AI tooling], priority: 7, enabled: true}
+    - {username: xdash, display_name: XDash, tags: [增长黑客, 产品, AI], priority: 6, enabled: true}
+    - {username: ai_jasonyu, display_name: 鱼总聊AI, tags: [AI, SaaS, 出海实战], priority: 6, enabled: true}
+    - {username: shao__meng, display_name: meng shao, tags: [AI顾问, 上下文工程, Agent], priority: 7, enabled: true}
+    - {username: calicastle, display_name: Cali Castle, tags: [设计工程, Agent, Raycast], priority: 6, enabled: true}
+    - {username: strrlthedev, display_name: STRRL, tags: [AI-native, 云, 容器, Agent], priority: 6, enabled: true}
+    - {username: linmiv, display_name: Linmi, tags: [Notion, 项目管理, 知识系统], priority: 6, enabled: true}
+    - {username: zhufengme, display_name: 朱峰, tags: [创业, AI应用], priority: 6, enabled: true}
+    - {username: howie_serious, display_name: howie.serious, tags: [Agent, 大模型, Token], priority: 6, enabled: true}
+    - {username: alchainhust, display_name: 花叔, tags: [AI Native Coder, 内容创作], priority: 6, enabled: true}
+    - {username: wangdefou, display_name: 得否, tags: [AI咨询, 转型, 非技术], priority: 6, enabled: true}
+    - {username: passluo, display_name: Passluo, tags: [中转站, AI, 泛流量], priority: 6, enabled: true}
+    - {username: zho_zho_zho, display_name: -Zho-, tags: [建筑, 艺术, AI生成], priority: 6, enabled: true}
+    - {username: lipeng0820, display_name: SimbaLee, tags: [科技开箱, AI体验], priority: 6, enabled: true}
+    - {username: xqliu, display_name: Larry, tags: [20年开发, AI观察], priority: 6, enabled: true}
+    - {username: indie_maker_fox, display_name: Indie Fox, tags: [独立maker, AI SaaS], priority: 6, enabled: true}
+    - {username: frxiaobei, display_name: 凡人小北, tags: [AI落地, 业务验证], priority: 6, enabled: true}
+    - {username: wshuyi, display_name: Wang Shuyi, tags: [AI for Science, 教育], priority: 6, enabled: true}
+    - {username: zaynhao, display_name: Zayn Hao, tags: [micro-SaaS, Gridea, 全栈], priority: 6, enabled: true}
+    - {username: bourneliu66, display_name: 刘小排, tags: [AI产品, Raphael, Fast3D], priority: 6, enabled: true}
+    - {username: daimajia, display_name: 代码家, tags: [Agent, Vibe Coding, 开源], priority: 6, enabled: true}
+    - {username: jefferytatsuya, display_name: Jeffery Kaneda, tags: [AI搜索, 知识引擎, Felo], priority: 6, enabled: true}
+    - {username: jesselaunz, display_name: Jesse Lau, tags: [AI, 道家, 中医, 创作], priority: 5, enabled: true}
+    - {username: berryxia, display_name: Berryxia.AI, tags: [AI工具, 系统提示词, prompt], priority: 6, enabled: true}
+    - {username: tangjinzhou, display_name: tangjinzhou, tags: [开源, MentorBook], priority: 6, enabled: true}
+    - {username: elliotchen100, display_name: 艾略特, tags: [EverMind, Agent记忆], priority: 6, enabled: true}
+    - {username: jakevin7, display_name: kabikabi, tags: [OpenCLI, AI, 数据库], priority: 6, enabled: true}
+    - {username: 9hills, display_name: 九原客, tags: [大模型, 泛流量], priority: 6, enabled: true}
+    - {username: weijunext, display_name: WeNext, tags: [全栈, Next.js, 出海], priority: 6, enabled: true}
+    - {username: ahshengchen, display_name: 菜脯, tags: [AmyMind, React, Flutter], priority: 5, enabled: true}
+    - {username: leeoxiang, display_name: Leo Xiang, tags: [Voice AI, RTC, 音视频], priority: 6, enabled: true}
+    - {username: gkxspace, display_name: 余温, tags: [AI产品, 商业化, 创业], priority: 6, enabled: true}
 
   # 英文区 AI 博主
   en_bloggers:
-    - username: karpathy
-      display_name: Andrej Karpathy
-      tags: [LLM, 深度学习]
-      priority: 9
-      enabled: true
-    - username: lexfridman
-      display_name: Lex Fridman
-      tags: [访谈, AI哲学]
-      priority: 6
-      enabled: true
-    - username: AndrewYNg
-      display_name: Andrew Ng
-      tags: [教育, 趋势]
-      priority: 7
-      enabled: true
-    - username: ID_AA_Carmack
-      display_name: John Carmack
-      tags: [AGI, 技术]
-      priority: 7
-      enabled: true
-    - username: drfeifei
-      display_name: Fei-Fei Li
-      tags: [人本AI, CV]
-      priority: 6
-      enabled: true
-    - username: rowancheung
-      display_name: Rowan Cheung
-      tags: [AI新闻汇总]
-      priority: 6
-      enabled: true
-    - username: MatthewBerman
-      display_name: Matthew Berman
-      tags: [模型评测]
-      priority: 6
-      enabled: true
-    - username: lilianweng
-      display_name: Lilian Weng
-      tags: [技术博客]
-      priority: 7
-      enabled: true
-    - username: rasbt
-      display_name: Sebastian Raschka
-      tags: [学习资源]
-      priority: 5
-      enabled: true
-    - username: alliekmiller
-      display_name: Allie K. Miller
-      tags: [AI商业]
-      priority: 5
-      enabled: true
-    - username: gdb
-      display_name: Greg Brockman
-      tags: [OpenAI]
-      priority: 7
-      enabled: true
-    - username: mustafasuleyman
-      display_name: Mustafa Suleyman
-      tags: [Microsoft AI]
-      priority: 7
-      enabled: true
+    - {username: karpathy, display_name: Andrej Karpathy, tags: [LLM, 深度学习], priority: 9, enabled: true}
+    - {username: lexfridman, display_name: Lex Fridman, tags: [访谈, AI哲学], priority: 6, enabled: true}
+    - {username: AndrewYNg, display_name: Andrew Ng, tags: [教育, 趋势], priority: 7, enabled: true}
+    - {username: ID_AA_Carmack, display_name: John Carmack, tags: [AGI, 技术], priority: 7, enabled: true}
+    - {username: drfeifei, display_name: Fei-Fei Li, tags: [人本AI, CV], priority: 6, enabled: true}
+    - {username: rowancheung, display_name: Rowan Cheung, tags: [AI新闻汇总], priority: 6, enabled: true}
+    - {username: MatthewBerman, display_name: Matthew Berman, tags: [模型评测], priority: 6, enabled: true}
+    - {username: lilianweng, display_name: Lilian Weng, tags: [技术博客], priority: 7, enabled: true}
+    - {username: rasbt, display_name: Sebastian Raschka, tags: [学习资源], priority: 5, enabled: true}
+    - {username: alliekmiller, display_name: Allie K. Miller, tags: [AI商业], priority: 5, enabled: true}
+    - {username: gdb, display_name: Greg Brockman, tags: [OpenAI], priority: 7, enabled: true}
+    - {username: mustafasuleyman, display_name: Mustafa Suleyman, tags: [Microsoft AI], priority: 7, enabled: true}
 
   # AI 大厂官方号
   officials:
-    - username: OpenAI
-      display_name: OpenAI
-      tags: [GPT, ChatGPT]
-      priority: 10
-      enabled: true
-    - username: AnthropicAI
-      display_name: Anthropic
-      tags: [Claude]
-      priority: 10
-      enabled: true
-    - username: GoogleDeepMind
-      display_name: Google DeepMind
-      tags: [Gemini]
-      priority: 9
-      enabled: true
-    - username: GoogleAI
-      display_name: Google AI
-      tags: [研究]
-      priority: 8
-      enabled: true
-    - username: xaboratory
-      display_name: xAI
-      tags: [Grok]
-      priority: 8
-      enabled: true
-    - username: NVIDIAAI
-      display_name: NVIDIA AI
-      tags: [GPU, 计算]
-      priority: 7
-      enabled: true
-    - username: MetaAI
-      display_name: Meta AI
-      tags: [Llama]
-      priority: 9
-      enabled: true
-    - username: MistralAI
-      display_name: Mistral
-      tags: [开源模型]
-      priority: 8
-      enabled: true
-    - username: Perplexity_ai
-      display_name: Perplexity
-      tags: [搜索AI]
-      priority: 7
-      enabled: true
-    - username: Alibaba_Qwen
-      display_name: 通义千问/Qwen
-      tags: [Qwen]
-      priority: 8
-      enabled: true
-    - username: 01ai_yi
-      display_name: 01.AI
-      tags: [Yi]
-      priority: 7
-      enabled: true
-    - username: deepseek_ai
-      display_name: DeepSeek
-      tags: [DeepSeek]
-      priority: 9
-      enabled: true
-    - username: MoonshotAI
-      display_name: Moonshot/Kimi
-      tags: [Kimi]
-      priority: 8
-      enabled: true
-    - username: MiniMaxAI
-      display_name: MiniMax
-      tags: [MiniMax]
-      priority: 7
-      enabled: true
-    - username: zhipuai
-      display_name: 智谱AI
-      tags: [GLM]
-      priority: 8
-      enabled: true
+    - {username: OpenAI, display_name: OpenAI, tags: [GPT, ChatGPT], priority: 10, enabled: true}
+    - {username: AnthropicAI, display_name: Anthropic, tags: [Claude], priority: 10, enabled: true}
+    - {username: GoogleDeepMind, display_name: Google DeepMind, tags: [Gemini], priority: 9, enabled: true}
+    - {username: GoogleAI, display_name: Google AI, tags: [研究], priority: 8, enabled: true}
+    - {username: xai, display_name: xAI, tags: [Grok], priority: 8, enabled: true}
+    - {username: NVIDIAAI, display_name: NVIDIA AI, tags: [GPU, 计算], priority: 7, enabled: true}
+    - {username: MetaAI, display_name: Meta AI, tags: [Llama], priority: 9, enabled: true}
+    - {username: MistralAI, display_name: Mistral, tags: [开源模型], priority: 8, enabled: true}
+    - {username: Perplexity_ai, display_name: Perplexity, tags: [搜索AI], priority: 7, enabled: true}
+    - {username: Alibaba_Qwen, display_name: 通义千问/Qwen, tags: [Qwen], priority: 8, enabled: true}
+    - {username: 01ai_yi, display_name: 01.AI, tags: [Yi], priority: 7, enabled: true}
+    - {username: deepseek_ai, display_name: DeepSeek, tags: [DeepSeek], priority: 9, enabled: true}
+    - {username: MoonshotAI, display_name: Moonshot/Kimi, tags: [Kimi], priority: 8, enabled: true}
+    - {username: MiniMaxAI, display_name: MiniMax, tags: [MiniMax], priority: 7, enabled: true}
+    - {username: zhipuai, display_name: 智谱AI, tags: [GLM], priority: 8, enabled: true}
 
   # 领导者个人号
   leaders:
-    - username: sama
-      display_name: Sam Altman
-      tags: [OpenAI CEO]
-      priority: 9
-      enabled: true
-    - username: demishassabis
-      display_name: Demis Hassabis
-      tags: [DeepMind CEO]
-      priority: 8
-      enabled: true
-    - username: ylecun
-      display_name: Yann LeCun
-      tags: [Meta首席AI科学家]
-      priority: 8
-      enabled: true
+    - {username: sama, display_name: Sam Altman, tags: [OpenAI CEO], priority: 9, enabled: true}
+    - {username: demishassabis, display_name: Demis Hassabis, tags: [DeepMind CEO], priority: 8, enabled: true}
+    - {username: ylecun, display_name: Yann LeCun, tags: [Meta首席AI科学家], priority: 8, enabled: true}
