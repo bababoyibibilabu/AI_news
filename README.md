@@ -6,7 +6,7 @@
 
 ## 功能
 
-- 📡 从 X 采集 50+ 信源的推文（直接调用 GraphQL API，免费无限制）
+- 📡 从 X 采集 130+ 信源的推文（直接调用 GraphQL API，免费无限制）
 - 🧹 自动过滤纯转发、广告，相似内容去重
 - 🔥 按互动数据加权排序，重要信息优先
 - 🤖 LLM 生成中文摘要 + 分类 + 今日要点
@@ -85,7 +85,7 @@ python -m src.main
 ```
 ├── config/
 │   ├── settings.yaml      # 全局设置
-│   └── sources.yaml       # 信源列表（45 个 AI 领域信源）
+│   └── sources.yaml       # 信源列表（130+ AI 领域信源）
 ├── prompts/
 │   └── digest_prompt.txt  # LLM Prompt 模板
 ├── src/
